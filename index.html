@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Springfield Üniversitesi - D'oh! Bilginin Başkenti</title>
+    <meta name="description" content="Springfield Üniversitesi - Simpsons dünyasının en prestijli eğitim kurumu. Homer Simpson rektörlüğünde bilim, sanat ve donut çalışmaları.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#anasayfa" class="nav-logo">
+                <span class="logo-icon">🍩</span>
+                <span class="logo-text">Springfield Üniversitesi</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#bolumler" class="nav-link">Bölümler</a></li>
+                <li><a href="#kadro" class="nav-link">Akademik Kadro</a></li>
+                <li><a href="#duyurular" class="nav-link">Duyurular</a></li>
+                <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🎓 2026-2027 Akademik Yılı Kayıtları Başladı!</div>
+            <h1 class="hero-title">
+                Springfield<br>
+                <span class="hero-title-accent">Üniversitesi</span>
+            </h1>
+            <p class="hero-subtitle">
+                "D'oh!" demeyin, "Diploma!" deyin. 1989'dan beri Springfield'ın en prestijli 
+                <em>(ve tek)</em> yüksek öğretim kurumu.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="742">0</span>
+                    <span class="stat-label">Öğrenci</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="35">0</span>
+                    <span class="stat-label">Sezon Deneyimi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label">Bölüm</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="999">0</span>
+                    <span class="stat-label">Donut Tüketimi/Gün</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#bolumler" class="btn btn-primary">Bölümleri Keşfet</a>
+                <a href="#kadro" class="btn btn-secondary">Kadroyu Tanı</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Aşağı Kaydır</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="section departments" id="bolumler">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📚 Akademik Birimler</span>
+                <h2 class="section-title">Bölümlerimiz</h2>
+                <p class="section-desc">Springfield Üniversitesi'nin eşsiz ve <em>biraz da tuhaf</em> bölümlerini keşfedin.</p>
+            </div>
+            <div class="departments-grid">
+                <div class="dept-card" data-aos="fade-up">
+                    <div class="dept-icon">☢️</div>
+                    <h3 class="dept-title">Nükleer Enerji ve Güvenlik(sizlik) Mühendisliği</h3>
+                    <p class="dept-desc">Springfield Nükleer Santrali ile işbirliği içinde yürütülen bu bölümde, nükleer enerji üretiminin <em>tehlikeli</em> inceliklerini öğrenin. Mezunlarımızın %73'ü hâlâ parlamaktadır.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="dept-icon">🍺</div>
+                    <h3 class="dept-title">Bira Bilimi ve Bar Kültürü Araştırmaları</h3>
+                    <p class="dept-desc">Duff birası'nın tarihinden modern bar felsefesine, Moe's Tavern'daki saha çalışmalarıyla desteklenen kapsamlı bir müfredat.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="dept-icon">🎷</div>
+                    <h3 class="dept-title">Müzik ve Üstün Yetenekli Çocuk Gelişimi</h3>
+                    <p class="dept-desc">Lisa Simpson'ın saksafon virtüözlüğünden ilham alan bu bölüm, genç dâhileri keşfetmeyi ve yetiştirmeyi amaçlar.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="dept-icon">📺</div>
+                    <h3 class="dept-title">Televizyon ve Karikatür İletişim Bilimleri</h3>
+                    <p class="dept-desc">Krusty the Clown Show'dan Itchy & Scratchy'ye, TV dünyasının en şiddet içeren programlarının prodüksiyon süreçleri.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="dept-icon">🍩</div>
+                    <h3 class="dept-title">Donut Mühendisliği ve Gastronomi</h3>
+                    <p class="dept-desc">Mükemmel donutun bilimsel formülünden pembe glazürlü donutun felsefi boyutlarına kadar geniş bir perspektif.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="dept-icon">⛪</div>
+                    <h3 class="dept-title">Komşuluk İlişkileri ve Dini Hoşgörü</h3>
+                    <p class="dept-desc">Ned Flanders'ın "Okily Dokily" felsefesiyle şekillenen, komşuluk hukuku ve dini çoğulculuk üzerine akademik çalışmalar.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="dept-icon">🎤</div>
+                    <h3 class="dept-title">Yaramazlık Sanatları ve Kara Tahta Edebiyatı</h3>
+                    <p class="dept-desc">Bart Simpson ekolünde, yaratıcı yaramazlık teknikleri ve kara tahtaya yazılan ceza cümlelerinin edebi analizi.</p>
+                    <div class="dept-tag">4 Yıllık Lisans</div>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="dept-icon">💰</div>
+                    <h3 class="dept-title">Tekelci Kapitalizm ve Kötü Patronluk</h3>
+                    <p class="dept-desc">Mr. Burns'ün iş stratejilerinden ilham alan bu bölüm, şirket yönetimi ve "Excellent!" deme sanatını öğretir.</p>
+                    <div class="dept-tag">4 Yıllık Lisans + Yüksek Lisans</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section class="section faculty" id="kadro">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">👨‍🏫 Akademik Kadro</span>
+                <h2 class="section-title">Değerli Hocalarımız</h2>
+                <p class="section-desc">Springfield'ın en "nitelikli" akademisyenleriyle tanışın.</p>
+            </div>
+            <div class="faculty-grid">
+                <div class="faculty-card" id="homer-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG45.png" 
+                             alt="Prof. Dr. Homer Simpson" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">🍩</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Prof. Dr. Homer J. Simpson</h3>
+                        <span class="faculty-role">Rektör & Donut Mühendisliği Bölüm Başkanı</span>
+                        <p class="faculty-quote">"Çocuklar, denemeye çalışmak başarısızlığın ilk adımıdır."</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="marge-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG56.png" 
+                             alt="Doç. Dr. Marge Simpson" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">💙</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Doç. Dr. Marge Simpson</h3>
+                        <span class="faculty-role">Komşuluk İlişkileri ve Aile Danışmanlığı</span>
+                        <p class="faculty-quote">"Hmmmmmm... Ödevinizi yapın çocuklar!"</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="burns-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG58.png" 
+                             alt="Prof. Dr. Montgomery Burns" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">💰</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Prof. Dr. C. Montgomery Burns</h3>
+                        <span class="faculty-role">Tekelci Kapitalizm Bölüm Başkanı & Mütevelli Heyeti Başkanı</span>
+                        <p class="faculty-quote">"Excellent... Sınavda hepiniz kalacaksınız."</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="lisa-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG48.png" 
+                             alt="Ar. Gör. Lisa Simpson" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">🎷</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Ar. Gör. Lisa Simpson</h3>
+                        <span class="faculty-role">Müzik ve Üstün Yetenekli Çocuk Gelişimi</span>
+                        <p class="faculty-quote">"Bilgi güçtür, ama saksafon güç üstüdür!"</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="bart-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG47.png" 
+                             alt="Öğr. Gör. Bart Simpson" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">😈</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Öğr. Gör. Bart Simpson</h3>
+                        <span class="faculty-role">Yaramazlık Sanatları Bölümü</span>
+                        <p class="faculty-quote">"Eat my shorts! ...yani, dersi dinleyin."</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="flanders-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG51.png" 
+                             alt="Doç. Dr. Ned Flanders" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">⛪</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Doç. Dr. Ned Flanders</h3>
+                        <span class="faculty-role">Komşuluk İlişkileri ve Dini Hoşgörü</span>
+                        <p class="faculty-quote">"Hi-diddly-ho, öğrenciler!"</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="skinner-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG11.png" 
+                             alt="Yrd. Doç. Dr. Seymour Skinner" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">🏫</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Yrd. Doç. Dr. Seymour Skinner</h3>
+                        <span class="faculty-role">Eğitim Bilimleri & Öğrenci İşleri Dekanı</span>
+                        <p class="faculty-quote">"SIMPSON! ...yani, öğrenciler lütfen sessiz olun."</p>
+                    </div>
+                </div>
+                <div class="faculty-card" id="frink-card">
+                    <div class="faculty-img-wrapper">
+                        <img src="https://pngimg.com/uploads/simpsons/simpsons_PNG43.png" 
+                             alt="Prof. Dr. John Frink" 
+                             class="faculty-img"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             loading="lazy">
+                        <div class="faculty-img-fallback" style="display:none;">🔬</div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Prof. Dr. John Frink</h3>
+                        <span class="faculty-role">Nükleer Enerji ve Bilimsel Araştırma Merkezi Müdürü</span>
+                        <p class="faculty-quote">"Glavin! Bu deneyin sonuçları muhteşem olacak... muhtemelen."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section class="section announcements" id="duyurular">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📢 Duyurular</span>
+                <h2 class="section-title">Güncel Duyurular</h2>
+                <p class="section-desc">Springfield Üniversitesi'nden son gelişmeler ve önemli duyurular.</p>
+            </div>
+            <div class="announcements-grid">
+                <div class="announcement-card urgent" id="ann-1">
+                    <div class="ann-badge urgent">🚨 ACİL</div>
+                    <div class="ann-date">12 Nisan 2026</div>
+                    <h3 class="ann-title">Nükleer Enerji Laboratuvarında Küçük Bir Sızıntı</h3>
+                    <p class="ann-text">Nükleer Enerji ve Güvenlik(sizlik) Mühendisliği Bölümü laboratuvarında meydana gelen <em>küçük</em> bir radyoaktif sızıntı nedeniyle, B Blok'un 3. katı 48 saat süreyle kapatılmıştır. Parlayan öğrencilerin sağlık merkezine başvurması rica olunur. Prof. Dr. Homer Simpson: "Sızıntı mı? Ben bir şey görmedim."</p>
+                </div>
+                <div class="announcement-card" id="ann-2">
+                    <div class="ann-badge info">📋 AKADEMİK</div>
+                    <div class="ann-date">10 Nisan 2026</div>
+                    <h3 class="ann-title">Donut Mühendisliği Final Sınavı İptal</h3>
+                    <p class="ann-text">Donut Mühendisliği bölümünün final sınavında kullanılacak tüm donutlar, Rektör Homer Simpson tarafından yanlışlıkla tüketilmiştir. Sınav, yeni donut tedariki sağlanana kadar ertelenmiştir. Öğrenciler bu sürede "Donutsuz Yaşam Felsefeleri" ek dersine katılabilir.</p>
+                </div>
+                <div class="announcement-card" id="ann-3">
+                    <div class="ann-badge event">🎉 ETKİNLİK</div>
+                    <div class="ann-date">8 Nisan 2026</div>
+                    <h3 class="ann-title">3. Geleneksel "Ay Caramba!" Bahar Şenliği</h3>
+                    <p class="ann-text">Öğr. Gör. Bart Simpson'ın organizasyonuyla gerçekleşecek olan Bahar Şenliği, bu yıl "Kaykay, Sapan ve Sanat" temasıyla düzenlenecektir. Etkinlikte sapan atıcılığı yarışması, kara tahtaya en hızlı ceza yazma maratonu ve Krusty the Clown özel gösterisi yer alacaktır.</p>
+                </div>
+                <div class="announcement-card" id="ann-4">
+                    <div class="ann-badge warning">⚠️ UYARI</div>
+                    <div class="ann-date">5 Nisan 2026</div>
+                    <h3 class="ann-title">Mütevelli Heyeti Başkanı Burns'den Tehdit... Pardon, Mesaj</h3>
+                    <p class="ann-text">Mütevelli Heyeti Başkanı Prof. Dr. Burns, öğrenci harçlarının %300 artırılacağını duyurmuştur. "Excellent! Bu parayla yeni bir köpek yarışı pisti yaptıracağım" diyen Burns, protestocu öğrencilere güvenlik köpeklerini salmakla tehdit etmiştir. Smithers, durumun kontrol altında olduğunu belirtmiştir.</p>
+                </div>
+                <div class="announcement-card" id="ann-5">
+                    <div class="ann-badge info">📋 KONFERANS</div>
+                    <div class="ann-date">3 Nisan 2026</div>
+                    <h3 class="ann-title">Prof. Dr. Frink'in "Glavin!" Bilim Konferansı</h3>
+                    <p class="ann-text">Prof. Dr. John Frink, bu hafta "Zamanda Yolculuk: Neden Henüz Yapamıyoruz Ama Yakında Yapacağız, Glavin!" başlıklı konferansını verecektir. Geçen yılki konferansta laboratuvarda patlama yaşandığı hatırlatılarak, bu sefer izleyicilerin koruyucu gözlük takması önerilmektedir.</p>
+                </div>
+                <div class="announcement-card" id="ann-6">
+                    <div class="ann-badge event">🎶 KÜLTÜR</div>
+                    <div class="ann-date">1 Nisan 2026</div>
+                    <h3 class="ann-title">Ar. Gör. Lisa Simpson Saksafon Resitali</h3>
+                    <p class="ann-text">Müzik ve Üstün Yetenekli Çocuk Gelişimi bölümünden Ar. Gör. Lisa Simpson, üniversite konser salonunda caz saksafon resitali verecektir. Program: "Baker Street", "Careless Whisper" ve özgün bestesi "Springfield Blues". Giriş ücretsizdir (Donut ile gelenlere ön sıra ayrılacaktır).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <section class="section contact" id="iletisim">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📍 İletişim</span>
+                <h2 class="section-title">Bize Ulaşın</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card" id="contact-address">
+                    <div class="contact-icon">🏛️</div>
+                    <h3>Adres</h3>
+                    <p>742 Evergreen Terrace Kampüsü<br>Springfield, NT 49007</p>
+                </div>
+                <div class="contact-card" id="contact-phone">
+                    <div class="contact-icon">📞</div>
+                    <h3>Telefon</h3>
+                    <p>+1 (939) DOH-UNIV<br>+1 (939) 364-8648</p>
+                </div>
+                <div class="contact-card" id="contact-email">
+                    <div class="contact-icon">📧</div>
+                    <h3>E-posta</h3>
+                    <p>info@springfield-uni.edu<br>rektor.homer@springfield-uni.edu</p>
+                </div>
+                <div class="contact-card" id="contact-hours">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Çalışma Saatleri</h3>
+                    <p>Pazartesi - Cuma: 09:00 - 17:00<br><em>(Donut molası: 10:00 - 10:45)</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🍩</span>
+                    <span class="logo-text">Springfield Üniversitesi</span>
+                </div>
+                <p class="footer-text">© 2026 Springfield Üniversitesi. Tüm hakları Homer tarafından yenmiştir.</p>
+                <p class="footer-disclaimer">Bu web sitesi tamamen hayali ve eğlence amaçlıdır. The Simpsons™ & © Fox ve ilgili kuruluşlarının tescilli markasıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
